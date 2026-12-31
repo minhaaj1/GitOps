@@ -22,7 +22,7 @@ spec:
     spec:
       initContainers:
         - name: init-db
-          image: minhaj1/taskflow:build-required
+          image: minhaj1/taskflow:v21
           imagePullPolicy: Always
           command: ["python", "-m", "flask", "--app", "app", "init-db"]
           envFrom:
@@ -39,7 +39,7 @@ spec:
               memory: 256Mi
       containers:
         - name: taskflow
-          image: minhaj1/taskflow:build-required
+          image: minhaj1/taskflow:v21
           imagePullPolicy: Always
           ports:
             - name: http
